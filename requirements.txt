@@ -1,0 +1,4 @@
+cryptography
+platformdirs
+requests
+urllib3
